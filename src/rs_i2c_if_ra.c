@@ -7,7 +7,6 @@
 *
 * SPDX-License-Identifier: BSD-3-Clause
 */
-
 /***********************************************************************************************************************
  * Includes
  **********************************************************************************************************************/
@@ -32,6 +31,7 @@ static fsp_err_t rs_i2c_if_os_semaphore_acquire(rs_i2c_if_semaphore_t const * p_
 static fsp_err_t rs_i2c_if_os_semaphore_release_from_ISR(rs_i2c_if_semaphore_t const * p_semaphore);
 
 #endif
+
 
 /**********************************************************************************************************************
  * Extern functions
