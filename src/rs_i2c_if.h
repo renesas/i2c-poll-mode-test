@@ -22,7 +22,6 @@
 #include "rs_i2c_if_api.h"
 #include "rm_isl76682_api.h"
 #include "rm_isl76682.h"
-
 #if defined(__CCRX__) || defined(__ICCRX__) || defined(__RX__)
  #include "r_comms_i2c_rx_config.h"
  #if BSP_CFG_RTOS_USED == 1            // FreeRTOS
@@ -49,7 +48,6 @@
   #include    "queue.h"
   #include    "semphr.h"
  #endif
-
 /* Common macro for FSP header files. There is also a corresponding FSP_FOOTER macro at the end of this file. */
 FSP_HEADER
 #endif
