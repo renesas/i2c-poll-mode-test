@@ -60,7 +60,6 @@ FSP_HEADER
  * Typedef definitions
  **********************************************************************************************************************/
 #if BSP_CFG_RTOS
-
 /* Mutex structure */
 typedef struct st_rs_i2c_if_mutex
 {
@@ -87,8 +86,6 @@ typedef struct st_rs_i2c_if_semaphore
  #endif
 } rs_i2c_if_semaphore_t;
 #endif
-
-
 
 /* I2C bus configuration */
 typedef struct st_rs_i2c_if_bus_extended_cfg
