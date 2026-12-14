@@ -60,7 +60,7 @@ FSP_HEADER
  * Typedef definitions
  **********************************************************************************************************************/
 #if BSP_CFG_RTOS
-/* Mutex structure */
+/* Mutex structures */
 typedef struct st_rs_i2c_if_mutex
 {
  #if BSP_CFG_RTOS == 1                 // ThreadX
