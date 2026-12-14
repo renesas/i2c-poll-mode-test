@@ -55,7 +55,7 @@ on:
     paths:
       - 'docs/**'
       - 'doc/**'
-      - '.github/workflows/build-deploy-doc-page.yml'
+      - '.github/workflows/build-deploy-github-page.yml'
   workflow_dispatch:
     inputs:
       homepage_md:
