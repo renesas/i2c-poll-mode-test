@@ -73,7 +73,7 @@ typedef struct st_rs_i2c_if_mutex
  #endif
 } rs_i2c_if_mutex_t;
 
-/* Semaphore Structure */
+/* Semaphore Structures */
 typedef struct st_rs_i2c_if_semaphore
 {
  #if BSP_CFG_RTOS == 1                 // ThreadX
