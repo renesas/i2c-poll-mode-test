@@ -44,7 +44,7 @@
 #   for edits to the workflow itself to trigger a build automatically.
 # =============================================================================
 
-name: Build and deploy documentation Page
+name: "🌐 Build and Deploy GitHub Page"
 
 on:
   push:
