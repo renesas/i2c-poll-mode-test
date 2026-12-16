@@ -10,6 +10,11 @@ on:
       - '.github/workflows/build-deploy-github-page.yml'
   workflow_dispatch:
     inputs:
+      source_ref:
+        description: 'Optional SBB branch name or full commit SHA to publish (blank = triggering ref)'
+        required: false
+        type: string
+        default: ''
       homepage_md:
         description: 'Optional Markdown homepage (e.g. docs/README.md)'
         required: false
@@ -26,3 +31,4 @@ jobs:
     uses: renesas/xplore-sbb-workflow/.github/workflows/build-deploy-github-page.yml@main
     with:
       homepage_md: ${{ inputs.homepage_md || '' }}
+      source_ref: ${{ inputs.source_ref || github.sha }}
