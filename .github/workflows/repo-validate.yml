@@ -1,0 +1,14 @@
+name: Validate SBB
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  validate:
+    uses: renesas/xplore-sbb-workflow/.github/workflows/validate-sbb.yml@main
+    with:
+      validation_path: "."
