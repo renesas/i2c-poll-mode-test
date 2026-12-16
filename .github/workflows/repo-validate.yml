@@ -7,8 +7,16 @@ on:
       - main
   workflow_dispatch:
 
+permissions:
+  contents: read
+
+concurrency:
+  group: repo-validation-${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
 jobs:
   validate:
+    name: Validate SBB directory
     uses: renesas/xplore-sbb-workflow/.github/workflows/validate-sbb.yml@main
     with:
       validation_path: "."
