@@ -6,6 +6,17 @@ on:
     branches:
       - main
   workflow_dispatch:
+    inputs:
+      branch:
+        description: 'Optional SBB branch to validate (leave blank for triggering commit)'
+        required: false
+        type: string
+        default: ''
+      commit_sha:
+        description: 'Optional full SBB commit SHA (overrides branch)'
+        required: false
+        type: string
+        default: ''
 
 permissions:
   contents: read
