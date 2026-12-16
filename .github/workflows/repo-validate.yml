@@ -1,4 +1,4 @@
-name: Validate SBB
+name: Validate Repository
 
 on:
   pull_request:
